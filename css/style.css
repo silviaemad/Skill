@@ -1,0 +1,949 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.all{
+     
+    font-family: "Roboto", sans-serif;
+}
+
+.all h1,h2,h3{
+    font-family: "Montserrat", sans-serif;
+}
+.all .feature , .gallery , .offer , .pricing , .team , .news , .choose{
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+}
+.all h2{
+   font-size: 35px;
+   text-transform: capitalize;
+   color: #47290b;
+ }
+.all .feature .feature-line , .gallery-line , .offer-line ,.choose-line , .pricing-line , .team-line , .news-line{
+   width: 130px;
+   height: 4px;
+   background-color: #975615;
+   margin: 10px auto ;
+}
+
+/* ............................navbar ..........................*/
+.navbar{
+    width: 100%;
+    height: 55px;
+    background-color: #303b32e6;
+    position: fixed;
+    z-index: 2;
+}
+.home{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../images/back4.jpg);
+    background-size:cover;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 15, 15, 0.779);
+}
+.nav-left{
+    height: 55px;
+    float: left;
+    padding: 13px;
+}
+.nav-left .house{
+    margin-left: 15px;
+    font-size: 26px;
+    color: rgb(255, 255, 255);
+}
+.navbar .nav-left input{
+    width: 250px;
+    height: 30px;
+    border: none;
+    padding-left: 35px;
+    border-radius: 15px;
+    position: absolute;
+    left: 80px;
+}
+.searchicon{
+    position: absolute;
+    top:22px;
+    left: 96px;
+    color: #975615;
+}
+.all .navbar .list{
+    margin-top: 18px;
+    float: right;
+    list-style: none; 
+    margin-right: 28px;
+}
+.all .navbar .list a{
+   color: rgb(255, 255, 255);
+   font-size: 17px;
+   font-weight: bold;
+   padding-bottom: 10px;
+   text-decoration: none;
+   position: relative;
+}
+.all .navbar .list a:hover{
+   color: #c06f1e;
+}
+.all .navbar .list .item{
+    display: inline-block;
+    margin-right: 20px;
+    text-transform:capitalize;
+}
+.all .navbar .list a::before{
+    position: absolute;
+    content: "";
+
+    width: 0;
+    height: 2px;
+
+    bottom: 0;
+    left: 0;
+    /* background-color:  rgb(91, 171, 240); ; */
+    background-color: #c06f1e;
+    opacity: 0;
+}
+.all .navbar .list a:hover::before{
+    width: 80%;
+    height: 2px;
+    transition: 1s;
+    opacity:  0.5 ;
+}
+.all .navbar .search{
+    width: 150px;
+    height: 65px;
+    background-color: aquamarine;
+}
+.bloglist{
+    width: 155px;
+    height: 160px;
+    padding:15px 10px;
+    border-radius: 10px;
+    border: 1px solid #975615;
+    list-style: none; 
+    background-color: #202325;
+    position: absolute;
+    top: 50px;
+    right: 40px;
+    display: none;
+     background-color: #303b32e6;
+}
+.all .navbar .bloglist a{
+   /* color:rgb(37, 84, 122); */
+   color: #c06f1e;
+   font-size: 17px;
+   text-transform: capitalize;
+   padding-bottom: 10px;
+   line-height: 43px;
+   text-decoration: none;
+   position: relative;
+}
+.all .navbar .bloglist a::before{
+    position: absolute;
+    content: "";
+
+    width: 0;
+    height: 2px;
+
+    bottom: 0;
+    left: 0;
+    /* background-color: rgb(0, 0, 0); */
+      background-color: #c06f1e;
+    opacity: 0;
+}
+.all .navbar .bloglist a:hover::before {
+    width: 90%;
+    height: 2px;
+    transition: 1s;
+    opacity:  0.5 ;
+}
+.blog:hover .bloglist{
+    display: block;
+}
+
+/* ..................welcome.................................... */
+.all .welcome{
+   width: 70%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+   transform: translate(-50%,-50%);
+   text-align: center;
+}
+.all .welcome .welcome-title{
+    font-size: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: rgb(255, 255, 255);
+}
+.all .welcome .welcome-p{
+    font-size: 20px;
+    margin: 18px 0;
+    line-height: 25px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    color: rgb(215, 213, 213);
+}
+.all .welcome button{
+    width: 130px;
+    height: 50px;
+    padding: 3px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    text-transform: capitalize;
+     background-color: #48514b;
+    color: #c06f1e;
+}
+.all .welcome .btn1:hover{
+     /* background-color: rgba(253, 254, 255, 0.589); */
+      background-color: #48514b9b;
+}
+.all .welcome .btn2:hover{
+    background-color: #9756158f;
+}
+.all .welcome .btn2{
+    background-color: #975615;
+    color: #fff;
+    margin-left: 5px;
+}
+
+/*.................. feature..................... */
+.all .feature{
+    padding: 70px;
+}
+.all .feature .feature-container{
+    width: 90%;
+    margin:80px auto;
+    overflow: auto;
+}
+.all .feature .feature-container .feature-card{
+    width: 31%;
+    float: left;
+    text-align: center;
+    padding: 20px 0px;
+    border-radius: 10px;
+    background-color: rgba(65, 74, 80, 0);
+     border: 1px solid #975615;
+    position: relative;
+}
+.all .feature .feature-container .feature-card::after{
+   position: absolute;
+   content: "";
+
+   width: 0;
+   height: 0;
+
+   top: 0;
+   left: 0;
+
+   opacity: 0;
+   border-radius: 10px;
+   background-color: #6868686f;
+   background-color: #3e4340a7;
+}
+.all .feature .feature-container .feature-card:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: 0.5s;
+   
+    
+}
+.all .feature .feature-container .card2{
+  margin-left: 3.5%;
+  margin-right: 3.5%;
+}
+.all .feature .feature-container .feature-card i{
+   font-size: 30px;
+   margin: 15px auto;
+   color: #c06f1e;
+}
+.all .feature .feature-container .feature-card .card-title{
+   font-size: 25px;
+   margin: 10px auto;
+   text-transform: capitalize;
+}
+.all .feature .feature-container .feature-card:hover .card-title{
+    color: rgb(0, 0, 0);
+}
+.all .feature .feature-container .feature-card .card-p{
+   margin: 15px auto 20px;
+   color: rgb(48, 48, 48);
+}
+.all .feature .feature-container .feature-card:hover .card-p{
+   margin: 15px auto 20px;
+   color: rgb(23, 23, 23);
+}
+.all .feature .feature-container .feature-card .card-a{
+    text-decoration: none;
+    font-size: 20px; 
+    text-transform: capitalize;
+    color: #c06f1e;
+}
+
+/* ....................gallery ...............*/
+.all .gallery{
+    padding: 60px;
+    background-color: #3c433ef4;
+}
+.all .gallery .gallery-title{
+   font-size: 36px;
+   text-transform: capitalize;
+   color: #975615;
+}
+.all .gallery .gallery-container{
+    width: 80%;
+    margin:40px auto;
+    overflow: auto;
+}
+.all .gallery .gallery-container .gallery-card{
+    width: 32%;
+    height: 37%;
+    float: left;
+    border-radius: 5px;
+    text-align: center;
+    background-color: rgba(65, 74, 80, 0.039);
+    position: relative;
+   margin: 1% 0;
+}
+.all .gallery .gallery-container .midel{
+    margin: 1% 2%;
+}
+.all .gallery .gallery-container .gallery-card img{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+.all .gallery .gallery-container .gallery-overlay{
+   position: absolute;
+   padding: 20px;
+    top: 0;
+    left: 0;
+    border-radius: 5px;
+
+    width: 100%;
+    height: 100%;
+
+    border: 1px solid #c06f1e;
+    background-color: rgba(0, 0, 0, 0.562);
+
+    visibility: hidden;
+    opacity: 0;
+    transition: 1s;
+}
+.all .gallery .gallery-container .gallery-card:hover .gallery-overlay{
+   visibility: visible;
+    opacity: 1;
+}
+.all .gallery .gallery-container .gallery-card .card-title{
+   font-size: 25px;
+   margin: 10px auto;
+   text-transform: capitalize;
+   color: #c06f1e;
+}
+.all .gallery .gallery-container .gallery-card .card-p{
+   margin: 19px auto 20px;
+   color: rgb(255, 255, 255);
+}
+.all .gallery .gallery-container .gallery-card i{
+   font-size: 25px;
+   margin: 15px 20px;
+   color: rgb(255, 255, 255);
+}
+.all .gallery .gallery-container .gallery-card .card-a{
+    text-decoration: none;
+   font-size: 20px; 
+   text-transform: capitalize;
+    color: rgb(255, 255, 255);
+}
+
+/*............................. offer........................... */
+.all .offer{
+    padding: 70px;
+}
+.all .offer .offer-container{
+    width: 90%;
+    margin:40px auto;
+    overflow: auto; 
+}
+.all .offer .offer-container .offer-card{
+   width: 30%;
+   height: 190px;
+    float: left;
+    text-align: center;
+    padding: 15px 10px 25px 10px;
+    border-radius: 10px;
+     border: 1px solid #c06f1e;
+    position: relative;
+    margin-bottom: 4%;
+}
+.all .offer .offer-container .midel{
+     margin-left: 4%;
+     margin-right: 4%;
+}
+.all .offer .offer-container .offer-card::after{
+   position: absolute;
+   border-radius: 10px;
+   content: "";
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 0;
+
+    background-color: #6868686f;
+    background-color: #3e4340a7;
+
+    visibility: hidden;
+    opacity: 0;
+    transition: 1s;
+}
+.all .offer .offer-container .offer-card:hover::after{
+    width: 100%;
+    height: 100%;
+    visibility: visible;
+    opacity: 1;
+   
+}
+.all .offer .offer-container .offer-card i{
+   font-size: 30px;
+   color: #975615;
+   float: left;
+   margin-top: 15px;
+}
+.all .offer .offer-container .offer-card .right{
+    float: right;
+    width: 85%;
+    text-align: left;
+    position: relative;
+}
+.all .offer .offer-container .offer-card .card-title{
+   font-size: 25px;
+   margin: 10px auto;
+   text-transform: capitalize;
+   color: #47290b;
+}
+.all .offer .offer-container .offer-card .card-p{
+  
+   color:rgb(48, 48, 48);
+}
+.all .offer .offer-container .offer-card .card-a{
+    text-decoration: none;
+   font-size: 20px; 
+   text-transform: capitalize;
+    color: rgb(255, 255, 255);
+}
+
+/* ............................choose.................... */
+.all .choose {
+    padding: 150px;
+}
+.all .choose .choose-line{
+  width: 130px;
+   margin: 10px 0px ;
+} 
+.all .choose .choose-left{
+    width: 60%;
+    height: 65vh;
+    float: left;
+    padding: 30px;
+    text-align: left;
+}
+
+.all .choose .choose-left .paragraph{
+   color: #975615;
+    margin: 35px 0;
+}
+.all .choose .choose-left .icon-p{
+    line-height: 45px;
+     color: rgb(0, 0, 0);    
+}
+.all .choose .choose-left i{
+    color:#c06f1e
+}
+.all .choose .choose-left span{
+    font-weight: bold;
+}
+.all .choose .choose-right{
+    width: 31%;
+    height: 68vh;
+    float: right;
+    position: relative;
+}
+.all .choose .choose-right .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 92%;
+    z-index: 2;
+    background-color: #343c36c5;
+}
+.all .choose .choose-right  img{
+    width: 100%;
+    height: 92%;
+    background-color: rgba(1, 94, 255, 0.256);
+}
+.all .choose .choose-right .three-circle{
+    width: 34%;
+    margin: auto;
+    height:8%;
+    overflow: auto;
+}
+.all .choose .choose-right .three-circle .circle{
+    width: 20px;
+    height:20px;
+    border-radius: 50%;
+    float: left;
+    margin: 5.5px;
+    background-color: #3c433e;
+    background-color:#975615;
+}
+.all .choose .choose-right .three-circle .one{
+    background-color:#975615;
+    background-color: #3c433e;
+}
+.all .choose .choose-right .three-circle .circle:hover{
+    background-color: #3c433e;
+}
+
+/* ..................icones.......................... */
+.all .icones{
+    width: 100%;
+    height: 50vh;
+    padding: 110px 130px;
+    overflow: auto;
+    background-image: url(../images/icon.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+    position: relative;
+}
+.all .icones .overlay{
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 100px;
+    background-color: #343c36c5;
+}
+.all .icones .icones-card{
+    width: 17%;
+    height: 70%;
+    float: left;
+    margin-left: 55px;
+    text-align: center;
+    font-size: 20px;
+    color: white;
+}
+.all .icones .icones-card i{
+    font-size: 40px;
+    margin-bottom: 10px;
+    color:#d07820;
+}
+.all .icones .icones-card p{
+    color: rgb(194, 194, 194);
+}
+
+/* .........................PRICING......................... */
+.all .pricing{
+    padding: 80px 70px;
+}
+.all .pricing .pricing-container{
+    width: 82%;
+    margin:50px auto;
+    overflow: auto;
+}
+.all .pricing .pricing-container .pricing-card{
+    width: 31%;
+    float: left;
+    text-align: center;
+    padding: 20px 10px;
+    text-transform: capitalize;
+    border-radius: 10px;
+    border: 1px solid #975615;
+    position: relative;
+    line-height: 35px;
+}
+.all .pricing .pricing-container .pricing-card .tit{
+    font-size: 22px;
+}
+.all .pricing .pricing-container .pricing-card:hover .tit{
+    color:#975615;
+}
+.all .pricing .pricing-container .midel{
+     margin-left: 3.5%;
+     margin-right: 3.5%;
+}
+.all .pricing .pricing-container .pricing-card::after{
+   position: absolute;
+   border-radius: 10px;
+   content: "";
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 0;
+
+    background-color: #3e4340a7;
+    visibility: hidden;
+    opacity: 0;
+    transition: .5s;
+    z-index: -1;
+}
+.all .pricing .pricing-container .pricing-card:hover::after{
+    width: 100%;
+    height: 100%;
+    visibility: visible;
+    opacity: 1;
+   
+}
+.all .pricing .pricing-container .pricing-card .card-circle{
+    width: 100px;
+    height: 100px;
+    padding: 20px 0;
+    border: 1px solid #975615;
+    color: #975615;
+    border-radius: 50%;
+    margin:10px auto;
+}
+.all .pricing .pricing-container .pricing-card .pricing-btn{
+    width: 140px;
+    height: 35px;
+    font-size: 20px;
+    text-transform: capitalize;
+    border: none;
+    border-radius: 10px;
+    margin: 10px 0; 
+    background-color: #51565189;
+    color: #975615;
+}
+.all .pricing .pricing-container .pricing-card:hover .pricing-btn{
+    background-color: rgb(250, 250, 250);
+    z-index: 1;
+    background-color: #975615;
+    color:#ffffff ;
+}
+
+/* ..........................marketing.................................... */
+.all .marketing{
+    width: 100%;
+    height: 60vh;
+    padding: 10%;
+    overflow: auto;
+    background-image: url(../images/77.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+    position: relative;
+}
+.all .marketing .overlay{
+     position: absolute;
+    background-color: #3e4841c5;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+}
+.all .marketing .container{
+    width: 80%;
+    height:60%;
+    margin:75px auto;
+}
+.all .marketing .container .marketing-card{
+    width: 40%;
+    height: 80%;
+    float: left;
+    margin-left: 70px;
+    font-size: 20px;
+    color: white;
+}
+.all .marketing .container .marketing-card .upcard {
+    width: 100%;
+    height: 60%;
+    padding: 10px  20px 10px 10px;
+    overflow: auto;
+    text-transform: capitalize;
+    
+}
+.all .marketing .container .marketing-card .upcard img{
+   width: 90px;
+   height: 90px;
+   border-radius: 50%;
+   margin-right: 7px;
+   float: left;
+}
+.all .marketing .container .marketing-card .upcard .upcard-right{
+    padding-top: 20px;
+    float: left;
+}
+.all .marketing .container .marketing-card .upcard .upcard-right h3{
+  font-size: 30px;
+  color: rgb(255, 255, 255);
+}
+.all .marketing .container .marketing-card .upcard .upcard-right h4{
+  color: #975615;
+}
+.all .marketing .container .marketing-card p{
+    color: grey;
+    line-height: 30px;
+    padding: 5px;
+}
+
+/* .......................team...................... */
+.team {
+     padding: 90px;
+}
+.all .team .team-line{
+   width: 70px;
+} 
+.team-parent {
+    width: 90%;
+    margin:60px auto;
+}
+.team-item {
+    background-color: #3e4340e6;
+    float: left;
+    width: 30%;
+    border-radius: 10px;
+    text-align: center;
+    padding: 18px  14px;
+    line-height: 30px;
+    position: relative;
+}
+.team-item2 {
+    margin: 0px  5%;
+}
+.team-img {
+    width: 85%;
+    margin: auto;
+    position: relative;
+}
+.team-img  img {
+    width: 100%;
+}
+.team-overlay {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: #48514b9b;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+}
+.team-item:hover   .team-overlay {
+    visibility: visible;
+    opacity: 1;
+}
+.team-overlay  a  {
+    display: block;
+    width: 40px;
+    height: 40px;
+    /* background-color: rgb(14, 60, 97); */
+    background-color:#3c433e ;
+    color: #975615;
+    font-size: 21px;
+    margin-left: auto ;
+}
+.team-overlay  a   i  {
+    line-height: 40px;
+}
+.info-title {
+    font-size: 25px;
+    text-transform: capitalize; 
+    margin-top: 15px;
+    color: #975615;
+}
+.info-h4 {
+    text-transform: capitalize;
+    color: #ffffff;
+}
+.team-item:hover   .info-title {
+    color: #fff;
+}
+.team-item:hover  .info-h4 {
+    color: #975615;
+}
+.team-item::after {
+    position: absolute;
+    content: "";
+    border-radius: 10px 0 0px 10px;
+
+    width: 0;
+    height: 100%;
+
+    top:0;
+    left: 0;
+
+    background-color:  #48514b9b;
+    opacity: 0 ;
+    transition: 1s;
+}
+.team-item:hover::after  {
+    width: 50%;
+    height: 100%;
+    opacity:  0.5 ;
+}
+.team-item::before {
+    position: absolute;
+    content: "";
+    border-radius: 0 10px 10px 0 ;
+
+    width: 0;
+    height:100%;
+
+    top: 0 ;
+    right: 0;
+
+    background-color: #48514b9b;
+    opacity: 0 ;
+     transition: 1s;
+    z-index: 1;
+}
+.team-item:hover::before  {
+    width: 50%;
+    height: 100%;
+    opacity:  0.5 ;
+} 
+
+/* ..............................news.................................... */
+.news {
+    padding: 60px;
+}
+.news-container {
+    width: 93%;
+    margin:50px auto;
+}
+.news-card {
+    float: left;
+    width: 30%;
+    border: 1px solid #c06f1e;
+    border-radius: 10px;
+    text-align: center;
+    padding: 18px  14px 10px 14px;
+    position: relative;
+}
+.midel{
+    margin: 0px  5%;
+}
+.news-img {
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+.news-img  img {
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+.all .news .news-container .news-info .info-icon a{
+  font-size: 19px;
+  color: #070707;
+}
+.all .news .news-container .news-info .info-icon a i{
+  font-size: 19px;
+  /* color: rgb(107, 107, 107); */
+  color: #975615;
+}
+.all .news .news-container .news-info h3{
+   line-height: 50px;
+   /* color: rgb(14, 60, 97); */
+   color: #975615;
+}
+.all .news .news-container .news-info a{
+    text-decoration: none;
+}
+.all .news .news-container .news-info .info-a{
+   line-height: 50px;
+   text-transform: capitalize;
+   font-size: 20px;
+   /* color: rgb(14, 60, 97); */
+   color: #975615;
+}
+.info-p {
+    color: #686868
+}
+.news-card::before {
+    position: absolute;
+    content: "";
+    border-radius: 10px;
+
+    width: 100%;
+    height: 0;
+
+    top:0;
+    left: 0;
+
+    background-color: #48514b9b;
+    background-color: #3e4340a7;
+    background-color: #3e4340a7;
+    opacity: 0 ;
+    transition: 1s;
+}
+.news-card:hover::before {
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+}
+
+/* ...................................LAST..................................... */
+.all .last{
+    width: 100%;
+    height: 52vh;
+    background-color: rgb(0, 0, 0);
+     background-color: #363b38;
+}
+.all .last .last-container{
+    width: 33%;
+    padding: 20px;
+    margin: auto;
+    text-align: center;
+}
+.all .last .last-container img{
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+}
+.all .last .last-container .last-circle{
+    width: 100%;
+    padding: 20px;
+    margin: auto;
+    overflow: auto;
+}
+.all .last .last-container .last-circle .circle{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    padding-top: 13px;
+    margin-left: 5px;
+    float: left;
+    text-align: center;
+    background-color: #48514b;
+}
+.all .last .last-container .last-circle a{
+  font-size: 25px;
+  /* margin-top: 10px; */
+  color:#c06f1e;
+}
+.all .last .last-container  h4{ 
+  color:#c06f1e;
+}
